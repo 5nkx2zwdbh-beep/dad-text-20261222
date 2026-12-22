@@ -9,7 +9,8 @@ because that is the order a dad actually texts in.
 import os
 from pathlib import Path
 
-# Revised once by hand: 'looked low in the photo' over 'is low'.
+# Revised by hand: 'looked low in the photo' over 'is low', and
+# the emoji is spelled out because dad cannot send the real one.
 LINE = ("Thumbs up (your mother showed me the emoji). Proud of the "
         "promotion. Check your tire pressure, it looked low in "
         "the photo.")
